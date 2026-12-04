@@ -20,10 +20,10 @@ Run `python devkit/demo_viewer.py --seq seq_01_single_01 --show` (or `--save doc
 ### Full Radar Scene (In-Box Labeled Crops + Out-of-Box Unused Returns)
 ![Full Radar Scene BEV and 3D](docs/demo/demo_scene_overview.png)
 
-### Animated Trajectory Replay Example (`seq_06_single_06`, Reference Baseline: Laya O9 Strong+H)
-*Illustration of how the sequential dataset is consumed during causal `W = 3 s` replay along the garage bend: cyan points show the active 3-second sliding radar window sweeping across both in-box cars and unused `outside_box` garage clutter, overlaid with reference predictions from the IRS 2027 Laya O9 Strong+H baseline (seed 42).*
+### Animated Trajectory Replay Example (`seq_08_single_08`, Reference Baseline: Laya O9 Strong+H)
+*Illustration of how the sequential dataset is consumed during causal `W = 3 s` replay along a dense multi-row garage aisle: radar returns are colored by height `Z` (meters, `turbo` colormap), showing ground/cars (blue–green) and noisy overhead garage ceiling clutter (orange–red) as the 3-second sliding window sweeps across both in-box cars and unused `outside_box` background points, overlaid with reference predictions from the IRS 2027 Laya O9 Strong+H baseline (seed 42).*
 
-![Animated Causal Replay on seq_06_single_06](docs/demo/demo_replay_seq_06.gif)
+![Animated Causal Replay on seq_08_single_08](docs/demo/demo_replay_seq_08.gif)
 
 ### Causal `W = 3 s` Sequential Sliding-Window Replay (Radar Frame)
 ![Causal Sequential Replay Demo](docs/demo/demo_sequential_replay.png)

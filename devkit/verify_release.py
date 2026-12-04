@@ -157,7 +157,7 @@ def check_demo_and_prompt() -> None:
         ROOT / "AI_QUICKSTART_PROMPT.md",
         ROOT / "devkit" / "demo_viewer.py",
         ROOT / "docs" / "demo" / "demo_scene_overview.png",
-        ROOT / "docs" / "demo" / "demo_replay_seq_06.gif",
+        ROOT / "docs" / "demo" / "demo_replay_seq_08.gif",
         ROOT / "docs" / "demo" / "demo_sequential_replay.png",
         ROOT / "docs" / "demo" / "demo_synthetic_vs_measured.png",
     ]
