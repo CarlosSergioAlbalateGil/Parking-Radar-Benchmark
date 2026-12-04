@@ -24,7 +24,7 @@ Following Gebru et al., *"Datasheets for Datasets"*, Communications of the ACM, 
 - **Are there missing data, noise, or known artifacts?**  
   - Two classifier classes (`person`, `motorcycle`) are present in the synthetic corpus and active as 5-way classifier outputs, but **absent** from the measured garage references (`0` measured references).
   - Across all `352` measured candidate cars, `75` cars (`21.3%`) lack at least one valid `W=3 s` window with `>= 8` distinct exclusively assigned returns during their first visit (`277` first-visit supported; `337` all-visit supported).
-  - Radar returns exhibit real-world sparsity, range-dependent dispersion, multipath, and occlusion typical of 77 GHz indoor garages.
+  - Radar returns exhibit real-world sparsity, range-dependent dispersion, multipath, and occlusion typical of 77 GHz indoor garages. In particular, **the garage ceiling is very noisy**, generating dense overhead clutter and multipath reflections in the upper vertical (`Z`) portion of `outside_box25.npz`.
   - Because `14` trajectories traverse the same physical underground parking facility, physical vehicles and structures may recur across different sequences; instance IDs are scoped per sequence.
 - **Does the dataset contain confidential or personally identifiable information (PII)?**  
   No. No RGB camera images, license plates, human faces, or raw calendar recording timestamps are included. All timestamps are shifted to relative seconds starting at `0.0 s` per sequence, and all internal filesystem paths have been removed.

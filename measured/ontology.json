@@ -54,7 +54,7 @@
       "measured_return_count": 2465798,
       "measured_return_fraction": 0.735,
       "storage": "measured/sequences/<seq_id>/outside_box25.npz",
-      "note": "All fused radar returns falling outside exclusive Box25 labeled object crops (ground, ceiling, distant/unannotated garage structures, and overlap-excluded returns). Provided for full-scene visualization, clutter analysis, and negative/background exploration; not evaluated as a classifier output class in the IRS 2027 5-way benchmark."
+      "note": "All fused radar returns falling outside exclusive Box25 labeled object crops (ground, ceiling, distant/unannotated garage structures, and overlap-excluded returns). Note that the garage ceiling is very noisy due to strong overhead multipath and structural clutter in upper Z coordinates. Provided for full-scene visualization, clutter analysis, and negative/background exploration; not evaluated as a classifier output class in the IRS 2027 5-way benchmark."
     }
   ]
 }
