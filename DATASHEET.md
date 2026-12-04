@@ -20,7 +20,7 @@ Following Gebru et al., *"Datasheets for Datasets"*, Communications of the ACM, 
 - **What do the instances represent?**  
   Two paired benchmark components:
   1. **Synthetic splits (`synthetic/`):** Individual synthetic radar-like point-cloud observations parameterized by nine geometric descriptors (O9) across 5 object classes (`car`, `person`, `motorcycle`, `column`, `wall`). Total rows: `46,065` train (`Control` and `Strong+H`), `19,330` validation, `9,670` original test, and `9,670` adapted test, derived from `375` mesh-disjoint 3D models (`261` train, `56` val, `58` test).
-  2. **Measured sequences (`measured/`):** `14` underground-parking mobile-robot trajectories (`10` single-cascade, `4` dual-cascade) containing `456` LiDAR-localized object crops (`352` candidate cars, `77` columns, `27` walls) with full per-return 3D world coordinates, return row IDs, observation counts, and relative timestamps (`t_rel_s >= 0.0`) synchronized to archived radar poses.
+  2. **Measured sequences (`measured/`):** `14` underground-parking mobile-robot trajectories (`10` single-cascade, `4` dual-cascade) containing `456` LiDAR-localized object crops (`352` candidate cars, `77` columns, `27` walls) with full per-return 3D world coordinates, return row IDs, observation counts, and relative timestamps (`t_rel_s >= 0.0`) synchronized to archived radar poses, plus full-resolution unused/out-of-box background returns (`outside_box25.npz`, `2,465,798` returns labeled `outside_box`) forming a 100% disjoint full-scene partition of every fused radar map.
 - **Are there missing data, noise, or known artifacts?**  
   - Two classifier classes (`person`, `motorcycle`) are present in the synthetic corpus and active as 5-way classifier outputs, but **absent** from the measured garage references (`0` measured references).
   - Across all `352` measured candidate cars, `75` cars (`21.3%`) lack at least one valid `W=3 s` window with `>= 8` distinct exclusively assigned returns during their first visit (`277` first-visit supported; `337` all-visit supported).
@@ -69,7 +69,7 @@ Following Gebru et al., *"Datasheets for Datasets"*, Communications of the ACM, 
 
 ## 6. Distribution
 
-- **Distribution Format:** Compact (~40–50 MB) self-contained archive using open, dependency-light formats (`.csv.gz`, `.csv`, `.npz`, `.json`) with `SHA256SUMS.txt` and MLCommons Croissant v1.0 (`croissant.json`).
+- **Distribution Format:** Compact (~78 MB) self-contained archive using open, dependency-light formats (`.csv.gz`, `.csv`, `.npz`, `.json`) with `SHA256SUMS.txt` and MLCommons Croissant v1.0 (`croissant.json`).
 - **License:** Data released under **CC-BY-4.0**; standalone devkit code under **MIT License**.
 
 ---

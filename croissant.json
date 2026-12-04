@@ -127,6 +127,14 @@
       "name": "measured_sequence_trajectories",
       "includes": "measured/sequences/*/trajectory.npz",
       "encodingFormat": "application/octet-stream"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "measured-sequence-outside-box",
+      "name": "measured_sequence_outside_box",
+      "description": "All unused / out-of-box radar returns ('outside_box') per sequence for full-scene visualization.",
+      "includes": "measured/sequences/*/outside_box25.npz",
+      "encodingFormat": "application/octet-stream"
     }
   ],
   "recordSet": [

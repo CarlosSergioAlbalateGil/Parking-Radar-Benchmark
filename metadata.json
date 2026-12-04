@@ -202,6 +202,12 @@
       "car": 337,
       "column": 52,
       "wall": 25
+    },
+    "radar_return_totals": {
+      "total_radar_returns": 3354957,
+      "in_box25_returns": 889159,
+      "outside_box25_returns": 2465798,
+      "outside_box25_fraction": 0.735
     }
   },
   "privacy_and_hygiene": {

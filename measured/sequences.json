@@ -42,7 +42,14 @@
         "crops_box25": "measured/sequences/seq_01_single_01/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_01_single_01/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_01_single_01/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_01_single_01/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_01_single_01/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_01_single_01/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 225921,
+        "in_box25_returns": 84559,
+        "outside_box25_returns": 141362,
+        "outside_box25_fraction": 0.6257
       }
     },
     {
@@ -70,7 +77,14 @@
         "crops_box25": "measured/sequences/seq_02_single_02/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_02_single_02/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_02_single_02/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_02_single_02/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_02_single_02/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_02_single_02/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 353660,
+        "in_box25_returns": 111624,
+        "outside_box25_returns": 242036,
+        "outside_box25_fraction": 0.6844
       }
     },
     {
@@ -98,7 +112,14 @@
         "crops_box25": "measured/sequences/seq_03_single_03/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_03_single_03/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_03_single_03/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_03_single_03/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_03_single_03/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_03_single_03/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 245015,
+        "in_box25_returns": 68375,
+        "outside_box25_returns": 176640,
+        "outside_box25_fraction": 0.7209
       }
     },
     {
@@ -126,7 +147,14 @@
         "crops_box25": "measured/sequences/seq_04_single_04/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_04_single_04/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_04_single_04/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_04_single_04/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_04_single_04/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_04_single_04/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 154142,
+        "in_box25_returns": 52892,
+        "outside_box25_returns": 101250,
+        "outside_box25_fraction": 0.6569
       }
     },
     {
@@ -154,7 +182,14 @@
         "crops_box25": "measured/sequences/seq_05_single_05/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_05_single_05/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_05_single_05/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_05_single_05/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_05_single_05/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_05_single_05/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 277384,
+        "in_box25_returns": 104865,
+        "outside_box25_returns": 172519,
+        "outside_box25_fraction": 0.622
       }
     },
     {
@@ -182,7 +217,14 @@
         "crops_box25": "measured/sequences/seq_06_single_06/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_06_single_06/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_06_single_06/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_06_single_06/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_06_single_06/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_06_single_06/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 281464,
+        "in_box25_returns": 68677,
+        "outside_box25_returns": 212787,
+        "outside_box25_fraction": 0.756
       }
     },
     {
@@ -210,7 +252,14 @@
         "crops_box25": "measured/sequences/seq_07_single_07/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_07_single_07/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_07_single_07/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_07_single_07/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_07_single_07/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_07_single_07/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 215493,
+        "in_box25_returns": 47522,
+        "outside_box25_returns": 167971,
+        "outside_box25_fraction": 0.7795
       }
     },
     {
@@ -238,7 +287,14 @@
         "crops_box25": "measured/sequences/seq_08_single_08/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_08_single_08/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_08_single_08/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_08_single_08/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_08_single_08/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_08_single_08/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 168174,
+        "in_box25_returns": 46581,
+        "outside_box25_returns": 121593,
+        "outside_box25_fraction": 0.723
       }
     },
     {
@@ -266,7 +322,14 @@
         "crops_box25": "measured/sequences/seq_09_single_09/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_09_single_09/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_09_single_09/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_09_single_09/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_09_single_09/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_09_single_09/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 323896,
+        "in_box25_returns": 63399,
+        "outside_box25_returns": 260497,
+        "outside_box25_fraction": 0.8043
       }
     },
     {
@@ -294,7 +357,14 @@
         "crops_box25": "measured/sequences/seq_10_single_10/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_10_single_10/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_10_single_10/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_10_single_10/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_10_single_10/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_10_single_10/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 166835,
+        "in_box25_returns": 24208,
+        "outside_box25_returns": 142627,
+        "outside_box25_fraction": 0.8549
       }
     },
     {
@@ -322,7 +392,14 @@
         "crops_box25": "measured/sequences/seq_11_dual_01/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_11_dual_01/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_11_dual_01/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_11_dual_01/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_11_dual_01/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_11_dual_01/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 326388,
+        "in_box25_returns": 69384,
+        "outside_box25_returns": 257004,
+        "outside_box25_fraction": 0.7874
       }
     },
     {
@@ -350,7 +427,14 @@
         "crops_box25": "measured/sequences/seq_12_dual_02/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_12_dual_02/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_12_dual_02/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_12_dual_02/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_12_dual_02/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_12_dual_02/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 225699,
+        "in_box25_returns": 77539,
+        "outside_box25_returns": 148160,
+        "outside_box25_fraction": 0.6564
       }
     },
     {
@@ -378,7 +462,14 @@
         "crops_box25": "measured/sequences/seq_13_dual_03/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_13_dual_03/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_13_dual_03/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_13_dual_03/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_13_dual_03/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_13_dual_03/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 82629,
+        "in_box25_returns": 17349,
+        "outside_box25_returns": 65280,
+        "outside_box25_fraction": 0.79
       }
     },
     {
@@ -406,8 +497,21 @@
         "crops_box25": "measured/sequences/seq_14_dual_04/crops_box25.npz",
         "crops_surface25": "measured/sequences/seq_14_dual_04/crops_surface25.npz",
         "trajectory_npz": "measured/sequences/seq_14_dual_04/trajectory.npz",
-        "trajectory_csv": "measured/sequences/seq_14_dual_04/trajectory.csv"
+        "trajectory_csv": "measured/sequences/seq_14_dual_04/trajectory.csv",
+        "outside_box25": "measured/sequences/seq_14_dual_04/outside_box25.npz"
+      },
+      "radar_return_counts": {
+        "total_radar_returns": 308257,
+        "in_box25_returns": 52185,
+        "outside_box25_returns": 256072,
+        "outside_box25_fraction": 0.8307
       }
     }
-  ]
+  ],
+  "radar_return_totals": {
+    "total_radar_returns": 3354957,
+    "in_box25_returns": 889159,
+    "outside_box25_returns": 2465798,
+    "outside_box25_fraction": 0.735
+  }
 }

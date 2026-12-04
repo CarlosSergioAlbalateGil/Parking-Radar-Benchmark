@@ -1,1 +1,2 @@
 numpy>=1.24
+matplotlib>=3.7  # optional: required only for devkit/demo_viewer.py

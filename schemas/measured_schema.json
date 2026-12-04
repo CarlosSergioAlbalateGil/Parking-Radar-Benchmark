@@ -43,5 +43,17 @@
       "pose_matrices": "float64 (P, 4, 4) - homogeneous world pose transforms M (R=M[:3,:3], t=M[:3,3])",
       "replay_pose_indices": "int32 (P_replay,) - deduplicated pose indices evaluated in chronological replay"
     }
+  },
+  "sequence_outside_box25_npz": {
+    "description": "All unused / out-of-box radar returns forming an exact disjoint partition with crops_box25.npz.",
+    "arrays": {
+      "class_label": "str scalar - 'outside_box'",
+      "return_world_xyz": "float32 (U, 3) - radar return 3D coordinates in sequence world frame (meters)",
+      "return_t_rel_s": "float32 (U,) - relative return timestamp from sequence start (seconds >= 0)",
+      "return_row_id": "int32 (U,) - unique original radar row index (disjoint from crops_box25 return_row_id)",
+      "return_pose_id": "int32 (U,) - radar pose index associated with return",
+      "return_observation_count": "int16 (U,) - observation multiplicity count per return",
+      "return_clock_ok": "bool (U,) - True if return timestamp matches trajectory clock within tolerance"
+    }
   }
 }

@@ -44,5 +44,17 @@
       "first_visit_w3s_supported": 22,
       "note": "Annotated in the 6 reviewed 3-class sequences only."
     }
+  ],
+  "non_classifier_scene_classes": [
+    {
+      "id": -1,
+      "name": "outside_box",
+      "in_synthetic_corpus": false,
+      "in_measured_reference": true,
+      "measured_return_count": 2465798,
+      "measured_return_fraction": 0.735,
+      "storage": "measured/sequences/<seq_id>/outside_box25.npz",
+      "note": "All fused radar returns falling outside exclusive Box25 labeled object crops (ground, ceiling, distant/unannotated garage structures, and overlap-excluded returns). Provided for full-scene visualization, clutter analysis, and negative/background exploration; not evaluated as a classifier output class in the IRS 2027 5-way benchmark."
+    }
   ]
 }

@@ -103,15 +103,30 @@ def load_objects_manifest(root: Path | str) -> list[dict[str, str]]:
         return list(csv.DictReader(f))
 
 
-def load_sequence(root: Path | str, seq_id: str, method: str = "box25") -> dict[str, Any]:
-    """Load one measured sequence (crops NPZ, trajectory NPZ, and sequence metadata)."""
+def load_outside_box(root: Path | str, seq_id: str) -> dict[str, np.ndarray]:
+    """Load all unused / out-of-box radar returns ('outside_box') for one sequence."""
+    path = Path(root) / "measured" / "sequences" / seq_id / "outside_box25.npz"
+    with np.load(path, allow_pickle=False) as z:
+        return {k: z[k] for k in z.files}
+
+
+def load_sequence(
+    root: Path | str,
+    seq_id: str,
+    method: str = "box25",
+    include_outside_box: bool = False,
+) -> dict[str, Any]:
+    """Load one measured sequence (crops NPZ, trajectory NPZ, metadata, and optional outside_box25)."""
     sdir = Path(root) / "measured" / "sequences" / seq_id
     meta = json.loads((sdir / "sequence_meta.json").read_text(encoding="utf-8"))
     with np.load(sdir / f"crops_{method}.npz", allow_pickle=False) as zc:
         crops = {k: zc[k] for k in zc.files}
     with np.load(sdir / "trajectory.npz", allow_pickle=False) as zt:
         traj = {k: zt[k] for k in zt.files}
-    return {"seq_id": seq_id, "method": method, "meta": meta, "crops": crops, "trajectory": traj}
+    out: dict[str, Any] = {"seq_id": seq_id, "method": method, "meta": meta, "crops": crops, "trajectory": traj}
+    if include_outside_box:
+        out["outside_box"] = load_outside_box(root, seq_id)
+    return out
 
 
 def replay_sequence_box25(

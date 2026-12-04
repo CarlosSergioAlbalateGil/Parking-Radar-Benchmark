@@ -4,10 +4,11 @@ Checks:
 1. Cryptographic SHA-256 integrity of every file listed in SHA256SUMS.txt.
 2. Zero leakage: no local Windows paths, no internal test sequences, no raw Unix calendar epochs.
 3. Synthetic Table 1 parity & strict mesh disjointness (261 / 56 / 58 meshes).
-4. Measured 14-sequence manifest parity (352 cars, 77 columns, 27 walls).
+4. Measured 14-sequence manifest & outside_box25.npz disjoint full-scene partition parity.
 5. Standalone causal sliding-window replay parity:
    - W = 3 s: exactly 277 first-visit supported cars, 34 columns, 22 walls (337 all-visits cars).
    - W = 1, 2, 3, 5 s car first-visit support sweep: 146, 250, 277, 300.
+6. Demo preview assets & AI quickstart prompt present.
 """
 from __future__ import annotations
 
@@ -24,6 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from devkit.loader import (
     load_objects_manifest,
+    load_outside_box,
     load_sequence,
     load_synthetic_npz,
     replay_sequence_box25,
@@ -110,10 +112,24 @@ def check_measured_and_replay() -> None:
     w3_first: Counter[str] = Counter()
     w3_all: Counter[str] = Counter()
     sweep_cars: dict[int, int] = {1: 0, 2: 0, 3: 0, 5: 0}
+    total_outside = 0
 
     for sm in seqs["sequences"]:
         seq_id = sm["seq_id"]
         bundle = load_sequence(ROOT, seq_id, method="box25")
+        out_box = load_outside_box(ROOT, seq_id)
+
+        # Verify outside_box25.npz disjointness & relative clock
+        assert str(out_box["class_label"]) == "outside_box"
+        in_ids = set(bundle["crops"]["return_row_id"].tolist())
+        out_ids = set(out_box["return_row_id"].tolist())
+        assert len(in_ids & out_ids) == 0, f"{seq_id}: overlap between in_box25 and outside_box25!"
+        rc = sm["radar_return_counts"]
+        assert len(in_ids) == rc["in_box25_returns"]
+        assert len(out_ids) == rc["outside_box25_returns"]
+        assert len(in_ids) + len(out_ids) == rc["total_radar_returns"]
+        total_outside += len(out_ids)
+
         pt = bundle["trajectory"]["pose_t_rel_s"]
         assert abs(float(pt[0])) < 1e-9 and float(pt[-1]) < 1000.0, f"Unexpected clock in {seq_id}"
 
@@ -128,10 +144,25 @@ def check_measured_and_replay() -> None:
                     if obj["all_visits_supported"]:
                         w3_all[obj["label"]] += 1
 
+    assert total_outside == 2465798, f"Unexpected outside_box total: {total_outside}"
     assert dict(w3_first) == {"car": 277, "column": 34, "wall": 22}, f"W=3s first-visit mismatch: {dict(w3_first)}"
     assert w3_all["car"] == 337, f"W=3s all-visits car mismatch: {w3_all['car']}"
     assert sweep_cars == {1: 146, 2: 250, 3: 277, 5: 300}, f"Window sweep mismatch: {sweep_cars}"
+    print(f"[PASS] Measured full-scene partition verified: 889,159 in-box + {total_outside:,} outside_box (0 overlap).")
     print(f"[PASS] Standalone sequential replay verified: W=3s first-visit={dict(w3_first)}, all-visits cars={w3_all['car']}, sweep={sweep_cars}.")
+
+
+def check_demo_and_prompt() -> None:
+    required = [
+        ROOT / "AI_QUICKSTART_PROMPT.md",
+        ROOT / "devkit" / "demo_viewer.py",
+        ROOT / "docs" / "demo" / "demo_scene_overview.png",
+        ROOT / "docs" / "demo" / "demo_sequential_replay.png",
+        ROOT / "docs" / "demo" / "demo_synthetic_vs_measured.png",
+    ]
+    for p in required:
+        assert p.is_file() and p.stat().st_size > 0, f"Missing demo/prompt asset: {p}"
+    print("[PASS] Demo viewer, preview PNGs, and AI quickstart prompt verified.")
 
 
 def main() -> None:
@@ -139,6 +170,7 @@ def main() -> None:
     check_hygiene()
     check_synthetic()
     check_measured_and_replay()
+    check_demo_and_prompt()
     print("\nALL RELEASE VERIFICATION CHECKS PASSED.")
 
 

@@ -23,6 +23,13 @@
     "crops_box25": "measured/sequences/seq_05_single_05/crops_box25.npz",
     "crops_surface25": "measured/sequences/seq_05_single_05/crops_surface25.npz",
     "trajectory_npz": "measured/sequences/seq_05_single_05/trajectory.npz",
-    "trajectory_csv": "measured/sequences/seq_05_single_05/trajectory.csv"
+    "trajectory_csv": "measured/sequences/seq_05_single_05/trajectory.csv",
+    "outside_box25": "measured/sequences/seq_05_single_05/outside_box25.npz"
+  },
+  "radar_return_counts": {
+    "total_radar_returns": 277384,
+    "in_box25_returns": 104865,
+    "outside_box25_returns": 172519,
+    "outside_box25_fraction": 0.622
   }
 }
