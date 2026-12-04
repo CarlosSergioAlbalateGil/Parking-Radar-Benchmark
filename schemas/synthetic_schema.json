@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic O9 Geometric Descriptor Split Schema",
+  "type": "object",
+  "required": [
+    "sample_id",
+    "mesh_id",
+    "label",
+    "label_id",
+    "split",
+    "variant",
+    "point_count",
+    "horizontal_major_extent_m",
+    "horizontal_minor_extent_m",
+    "vertical_extent_m",
+    "horizontal_to_vertical_ratio",
+    "horizontal_aspect_ratio",
+    "mean_range_m",
+    "range_spread_m",
+    "volumetry_3d"
+  ],
+  "properties": {
+    "sample_id": {
+      "type": "string",
+      "description": "Unique synthetic observation identifier"
+    },
+    "mesh_id": {
+      "type": "string",
+      "description": "Disjoint 3D mesh source identity (never shared across train/val/test)"
+    },
+    "label": {
+      "type": "string",
+      "enum": [
+        "car",
+        "person",
+        "motorcycle",
+        "column",
+        "wall"
+      ]
+    },
+    "label_id": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "train",
+        "val",
+        "test"
+      ]
+    },
+    "variant": {
+      "type": "string",
+      "description": "Raycasting noise/scaling perturbation profile"
+    },
+    "geometry_family": {
+      "type": "string"
+    },
+    "xyz_sha256": {
+      "type": "string",
+      "description": "SHA-256 digest of source point cloud XYZ"
+    },
+    "point_count": {
+      "type": "integer",
+      "minimum": 8,
+      "description": "Number of 3D returns in crop"
+    },
+    "horizontal_major_extent_m": {
+      "type": "number",
+      "description": "2nd-98th percentile span along major horizontal PCA axis (m)"
+    },
+    "horizontal_minor_extent_m": {
+      "type": "number",
+      "description": "2nd-98th percentile span along minor horizontal PCA axis (m)"
+    },
+    "vertical_extent_m": {
+      "type": "number",
+      "description": "2nd-98th percentile span along vertical Z axis (m)"
+    },
+    "horizontal_to_vertical_ratio": {
+      "type": "number",
+      "description": "major / max(vertical, 0.001)"
+    },
+    "horizontal_aspect_ratio": {
+      "type": "number",
+      "description": "major / max(minor, 0.001)"
+    },
+    "mean_range_m": {
+      "type": "number",
+      "description": "Mean Euclidean distance from query radar origin (m)"
+    },
+    "range_spread_m": {
+      "type": "number",
+      "description": "2nd-98th percentile Euclidean range spread (m)"
+    },
+    "volumetry_3d": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 0.34,
+      "description": "lambda_min / trace(cov(XYZ))"
+    }
+  }
+}

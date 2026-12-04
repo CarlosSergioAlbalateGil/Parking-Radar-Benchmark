@@ -1,0 +1,28 @@
+{
+  "seq_id": "seq_01_single_01",
+  "session": "single_cascade",
+  "annotation_tier": "reviewed_3class",
+  "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+  "duration_s": 79.555,
+  "num_poses": 370,
+  "num_replay_poses": 368,
+  "num_objects": 28,
+  "class_counts": {
+    "car": 15,
+    "column": 8,
+    "wall": 5
+  },
+  "box25_fused_valid_crops": 25,
+  "surface25_fused_valid_crops": 27,
+  "box25_first_visit_supported_w3s": {
+    "car": 15,
+    "column": 2,
+    "wall": 5
+  },
+  "files": {
+    "crops_box25": "measured/sequences/seq_01_single_01/crops_box25.npz",
+    "crops_surface25": "measured/sequences/seq_01_single_01/crops_surface25.npz",
+    "trajectory_npz": "measured/sequences/seq_01_single_01/trajectory.npz",
+    "trajectory_csv": "measured/sequences/seq_01_single_01/trajectory.csv"
+  }
+}

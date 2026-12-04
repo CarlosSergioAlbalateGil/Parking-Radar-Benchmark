@@ -1,0 +1,152 @@
+{
+  "classes": [
+    "car",
+    "person",
+    "motorcycle",
+    "column",
+    "wall"
+  ],
+  "features": [
+    "point_count",
+    "horizontal_major_extent_m",
+    "horizontal_minor_extent_m",
+    "vertical_extent_m",
+    "horizontal_to_vertical_ratio",
+    "horizontal_aspect_ratio",
+    "mean_range_m",
+    "range_spread_m",
+    "volumetry_3d"
+  ],
+  "splits": {
+    "o9_control_train": {
+      "role": "O9_control",
+      "file": "synthetic/o9_control_train.csv.gz",
+      "rows": 46065,
+      "unique_meshes": 261,
+      "unique_xyz_hashes": 46065,
+      "class_counts": {
+        "car": 9213,
+        "person": 9213,
+        "motorcycle": 9213,
+        "column": 9213,
+        "wall": 9213
+      },
+      "top_variants": {
+        "clean_control": 16630,
+        "noisy_moderate": 15660,
+        "noisy_hard": 10155,
+        "complete": 2575,
+        "lower_visible": 232,
+        "upper_visible": 213,
+        "middle_visible": 196,
+        "limb_surface_dropout": 183,
+        "lateral_occlusion": 169,
+        "behind_vehicle": 52
+      }
+    },
+    "o9_strong_h_train": {
+      "role": "O9_strong_h",
+      "file": "synthetic/o9_strong_h_train.csv.gz",
+      "rows": 46065,
+      "unique_meshes": 261,
+      "unique_xyz_hashes": 46065,
+      "class_counts": {
+        "car": 9213,
+        "person": 9213,
+        "motorcycle": 9213,
+        "column": 9213,
+        "wall": 9213
+      },
+      "top_variants": {
+        "clean_control": 16630,
+        "noisy_moderate": 15660,
+        "noisy_hard": 10155,
+        "complete": 2575,
+        "lower_visible": 232,
+        "upper_visible": 213,
+        "middle_visible": 196,
+        "limb_surface_dropout": 183,
+        "lateral_occlusion": 169,
+        "behind_vehicle": 52
+      }
+    },
+    "o9_val": {
+      "role": "common_validation",
+      "file": "synthetic/o9_val.csv.gz",
+      "rows": 19330,
+      "unique_meshes": 56,
+      "unique_xyz_hashes": 18363,
+      "class_counts": {
+        "car": 3866,
+        "person": 3866,
+        "motorcycle": 3866,
+        "column": 3866,
+        "wall": 3866
+      },
+      "top_variants": {
+        "refused_prefusion": 8700,
+        "clean_control": 3898,
+        "noisy_moderate": 3687,
+        "noisy_hard": 2310,
+        "complete": 535,
+        "lower_visible": 53,
+        "lateral_occlusion": 42,
+        "limb_surface_dropout": 39,
+        "middle_visible": 34,
+        "upper_visible": 30
+      }
+    },
+    "o9_test_original": {
+      "role": "original_test",
+      "file": "synthetic/o9_test_original.csv.gz",
+      "rows": 9670,
+      "unique_meshes": 58,
+      "unique_xyz_hashes": 9670,
+      "class_counts": {
+        "car": 1934,
+        "person": 1934,
+        "motorcycle": 1934,
+        "column": 1934,
+        "wall": 1934
+      },
+      "top_variants": {
+        "clean_control": 3275,
+        "noisy_moderate": 3192,
+        "noisy_hard": 2443,
+        "complete": 535,
+        "lower_visible": 57,
+        "middle_visible": 47,
+        "limb_surface_dropout": 44,
+        "lateral_occlusion": 37,
+        "upper_visible": 33,
+        "behind_vehicle": 7
+      }
+    },
+    "o9_test_adapted": {
+      "role": "adapted_test",
+      "file": "synthetic/o9_test_adapted.csv.gz",
+      "rows": 9670,
+      "unique_meshes": 58,
+      "unique_xyz_hashes": 9666,
+      "class_counts": {
+        "car": 1934,
+        "person": 1934,
+        "motorcycle": 1934,
+        "column": 1934,
+        "wall": 1934
+      },
+      "top_variants": {
+        "refused_prefusion": 8705,
+        "clean_control": 363,
+        "noisy_moderate": 345,
+        "noisy_hard": 257
+      }
+    }
+  },
+  "mesh_disjointness_verified": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0,
+    "total_unique_meshes": 375
+  }
+}

@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset or devkit, please cite the accompanying IRS 2027 paper."
+title: "IRS 2027 Parking Radar-LiDAR Geometric Classification Benchmark"
+version: "1.0.0"
+date-released: "2027-06-02"
+license: CC-BY-4.0
+authors:
+  - family-names: "Albalate"
+    given-names: "Carlos"
+    email: "csalbgil@iteam.upv.es"
+    affiliation: "iTEAM, Universitat Politècnica de València"
+  - family-names: "Villena-Jiménez"
+    given-names: "Carlos"
+    affiliation: "iTEAM, Universitat Politècnica de València"
+  - family-names: "Fenollosa"
+    given-names: "Saúl"
+    affiliation: "iTEAM, Universitat Politècnica de València"
+  - family-names: "Cardona"
+    given-names: "Narcis"
+    affiliation: "iTEAM, Universitat Politècnica de València"
+keywords:
+  - automotive radar
+  - point clouds
+  - synthetic-to-real transfer
+  - sequential classification
+  - LiDAR localization
+  - underground parking
+preferred-citation:
+  type: conference-paper
+  title: "Synthetic-to-Measured Sequential Classification of LiDAR-Localized Parking Radar Crops with Geometric Descriptors"
+  authors:
+    - family-names: "Albalate"
+      given-names: "Carlos"
+    - family-names: "Villena-Jiménez"
+      given-names: "Carlos"
+    - family-names: "Fenollosa"
+      given-names: "Saúl"
+    - family-names: "Cardona"
+      given-names: "Narcis"
+  collection-title: "Proceedings of the International Radar Symposium (IRS 2027)"
+  year: 2027

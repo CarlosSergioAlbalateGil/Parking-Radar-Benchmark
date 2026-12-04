@@ -1,0 +1,48 @@
+{
+  "classifier_classes": [
+    {
+      "id": 0,
+      "name": "car",
+      "in_synthetic_corpus": true,
+      "in_measured_reference": true,
+      "measured_total": 352,
+      "first_visit_w3s_supported": 277
+    },
+    {
+      "id": 1,
+      "name": "person",
+      "in_synthetic_corpus": true,
+      "in_measured_reference": false,
+      "measured_total": 0,
+      "first_visit_w3s_supported": 0,
+      "note": "Active 5-way classifier output; absent from measured garage references."
+    },
+    {
+      "id": 2,
+      "name": "motorcycle",
+      "in_synthetic_corpus": true,
+      "in_measured_reference": false,
+      "measured_total": 0,
+      "first_visit_w3s_supported": 0,
+      "note": "Active 5-way classifier output; absent from measured garage references."
+    },
+    {
+      "id": 3,
+      "name": "column",
+      "in_synthetic_corpus": true,
+      "in_measured_reference": true,
+      "measured_total": 77,
+      "first_visit_w3s_supported": 34,
+      "note": "Annotated in the 6 reviewed 3-class sequences only."
+    },
+    {
+      "id": 4,
+      "name": "wall",
+      "in_synthetic_corpus": true,
+      "in_measured_reference": true,
+      "measured_total": 27,
+      "first_visit_w3s_supported": 22,
+      "note": "Annotated in the 6 reviewed 3-class sequences only."
+    }
+  ]
+}

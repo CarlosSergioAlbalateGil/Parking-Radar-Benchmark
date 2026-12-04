@@ -1,0 +1,26 @@
+{
+  "radar": {
+    "model": "Texas Instruments AWR2243-2X-CAS-EVM",
+    "operating_frequency_band_ghz": [
+      76.0,
+      80.92
+    ],
+    "effective_sampled_bandwidth_ghz": 4.0,
+    "mimo_array_configuration": "6 TX x 8 RX TDM (38-position virtual aperture)",
+    "nominal_azimuth_resolution_deg": 3.0,
+    "frame_rate_hz": 5.71,
+    "unambiguous_range_m": 19.2,
+    "unambiguous_velocity_mps": 2.42,
+    "input_modality_used": "3D XYZ point cloud returns only (no Doppler, RCS, or raw ADC tensors)"
+  },
+  "localization_reference": {
+    "modality": "Synchronized 3D LiDAR semantic/instance bounding boxes padded by 0.25 m per face (Box)",
+    "exclusivity_policy": "Exclusive return assignment removes radar returns falling inside overlapping object boxes",
+    "sensitivity_crop_variant": "Surface25 (returns within 0.25 m of LiDAR object surface points)"
+  },
+  "coordinate_frames": {
+    "world_frame": "Per-sequence metric Cartesian frame (meters, right-handed Z-up) aligned to radar/LiDAR map",
+    "world_to_radar_transform": "p_radar = (p_world - t) @ R; p_radar[:, 1] *= -1, where M[:3,:3]=R, M[:3,3]=t",
+    "timestamp_convention": "Relative seconds from sequence start (t_rel_s = t - t0 >= 0.0); raw calendar dates removed"
+  }
+}

@@ -1,0 +1,22 @@
+Dual License Notice for IRS 2027 Parking Radar-LiDAR Geometric Classification Benchmark (v1.0.0)
+
+1. Dataset Files (synthetic/, measured/, schemas/, metadata.json, croissant.json, DATASHEET.md)
+   Licensed under the Creative Commons Attribution 4.0 International License (CC-BY-4.0).
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+   You are free to share (copy and redistribute) and adapt (remix, transform, build upon)
+   the material for any purpose, provided you give appropriate credit by citing the
+   accompanying IRS 2027 paper (see CITATION.cff).
+
+2. Software / Devkit Code (devkit/)
+   Licensed under the MIT License:
+
+   Copyright (c) 2026-2027 Carlos Albalate, Carlos Villena-Jiménez, Saúl Fenollosa, Narcis Cardona (iTEAM-UPV)
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+   and associated documentation files (the "Software"), to deal in the Software without restriction,
+   including without limitation the rights to use, copy, modify, merge, publish, distribute,
+   sublicense, and/or sell copies of the Software, subject to the following conditions:
+   The above copyright notice and this permission notice shall be included in all copies or
+   substantial portions of the Software.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.

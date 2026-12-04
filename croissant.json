@@ -1,0 +1,363 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "source": "cr:source"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "irs2027_parking_radar_benchmark_v1",
+  "description": "Compact FAIR benchmark for synthetic-to-measured sequential classification of LiDAR-localized 77 GHz automotive radar point-cloud crops using nine spatial geometric descriptors.",
+  "version": "1.0.0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": [
+    {
+      "@type": "sc:Person",
+      "name": "Carlos Albalate",
+      "affiliation": {
+        "@type": "sc:Organization",
+        "name": "iTEAM, Universitat Politècnica de València"
+      }
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Carlos Villena-Jiménez",
+      "affiliation": {
+        "@type": "sc:Organization",
+        "name": "iTEAM, Universitat Politècnica de València"
+      }
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Saúl Fenollosa",
+      "affiliation": {
+        "@type": "sc:Organization",
+        "name": "iTEAM, Universitat Politècnica de València"
+      }
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Narcis Cardona",
+      "affiliation": {
+        "@type": "sc:Organization",
+        "name": "iTEAM, Universitat Politècnica de València"
+      }
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "objects-manifest-csv",
+      "name": "objects_manifest.csv",
+      "contentUrl": "measured/objects_manifest.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "0f7195e19626358244402a0cd26eabfa93096c55422046c22936ae28b382c1cb"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "synthetic-o9-control-train",
+      "name": "o9_control_train.csv.gz",
+      "contentUrl": "synthetic/o9_control_train.csv.gz",
+      "encodingFormat": "application/gzip",
+      "sha256": "f95c99fc8b946d6c30b7fa9d91499d96546165ab8c1bd984cefbd0b76a53f7e2"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "synthetic-o9-strong-h-train",
+      "name": "o9_strong_h_train.csv.gz",
+      "contentUrl": "synthetic/o9_strong_h_train.csv.gz",
+      "encodingFormat": "application/gzip",
+      "sha256": "e8d697b152c38e800ab0843dc61978ded4fa9862c6d151055adab66a6b6c3d82"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "synthetic-o9-val",
+      "name": "o9_val.csv.gz",
+      "contentUrl": "synthetic/o9_val.csv.gz",
+      "encodingFormat": "application/gzip",
+      "sha256": "b1a604df3e7d835c68fdb1e6318d390e0db6b9870ef4243b7f723db7f7893909"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "synthetic-o9-test-original",
+      "name": "o9_test_original.csv.gz",
+      "contentUrl": "synthetic/o9_test_original.csv.gz",
+      "encodingFormat": "application/gzip",
+      "sha256": "53369ff6b6be7033b23b86837c34fe1051c4e0f5e4cba88085a8b5a6aedc1fe6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "synthetic-o9-test-adapted",
+      "name": "o9_test_adapted.csv.gz",
+      "contentUrl": "synthetic/o9_test_adapted.csv.gz",
+      "encodingFormat": "application/gzip",
+      "sha256": "4f8e51b09e575ab5f9fa0292085df3539b0518a285cba12230fff1107a3675e1"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "measured-sequence-crops",
+      "name": "measured_sequence_crops",
+      "includes": "measured/sequences/*/crops_*.npz",
+      "encodingFormat": "application/octet-stream"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "measured-sequence-trajectories",
+      "name": "measured_sequence_trajectories",
+      "includes": "measured/sequences/*/trajectory.npz",
+      "encodingFormat": "application/octet-stream"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "measured_objects",
+      "name": "measured_objects",
+      "description": "456 LiDAR-localized underground-parking objects (352 cars, 77 columns, 27 walls) across 14 sequences.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "object_uid",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "object_uid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "seq_id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "seq_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "session",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "session"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "annotation_tier",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "annotation_tier"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "instance_id",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "instance_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "label",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "label_id",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "label_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "lidar_annotated_points",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "lidar_annotated_points"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "box25_points_before_excl",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "box25_points_before_excl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "box25_points_after_excl",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "box25_points_after_excl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "box25_has_fused_crop",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "box25_has_fused_crop"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "surface25_points_after_excl",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "surface25_points_after_excl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "surface25_has_fused_crop",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "surface25_has_fused_crop"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "box25_first_visit_supported_w3s",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "box25_first_visit_supported_w3s"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "box25_all_visits_supported_w3s",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "box25_all_visits_supported_w3s"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "box25_w3s_visits",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "box25_w3s_visits"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "box25_w3s_valid_steps",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "objects-manifest-csv"
+            },
+            "extract": {
+              "column": "box25_w3s_valid_steps"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Measured Sequential Parking Radar Benchmark Schema",
+  "objects_manifest_csv": {
+    "columns": {
+      "object_uid": "Unique object identifier (<seq_id>__id<NNNN>)",
+      "seq_id": "Anonymized sequence identifier (seq_01_single_01 .. seq_14_dual_04)",
+      "session": "single_cascade or dual_cascade",
+      "annotation_tier": "reviewed_3class (6 seqs) or historical_car_only (8 seqs)",
+      "instance_id": "Per-sequence LiDAR instance integer ID",
+      "label": "Reference semantic class (car, column, wall)",
+      "label_id": "Integer index in 5-class ontology (car=0, column=3, wall=4)",
+      "lidar_annotated_points": "Number of LiDAR reference points in object instance",
+      "box25_points_before_excl": "Radar returns in padded Box before exclusivity filtering",
+      "box25_points_after_excl": "Exclusively assigned radar returns in padded Box",
+      "box25_has_fused_crop": "1 if object has >=8 exclusive Box radar returns in fused map",
+      "surface25_points_after_excl": "Exclusively assigned radar returns in Surface25 crop",
+      "surface25_has_fused_crop": "1 if object has >=8 exclusive Surface25 radar returns",
+      "box25_first_visit_supported_w3s": "1 if >=1 valid W=3s window (>=8 pts, finite descriptors) in first visit",
+      "box25_all_visits_supported_w3s": "1 if >=1 valid W=3s window across all trajectory visits",
+      "box25_w3s_visits": "Number of trajectory visits with valid W=3s windows",
+      "box25_w3s_valid_steps": "Total number of valid W=3s sliding-window steps"
+    }
+  },
+  "sequence_crops_npz": {
+    "arrays": {
+      "object_instance_ids": "int32 (K,) - instance IDs in sequence",
+      "object_labels": "str (K,) - reference class label per object",
+      "object_has_fused_crop": "bool (K,) - True if object has >=8 fused returns stored",
+      "object_offsets": "int64 (K+1,) - CSR offsets slicing return_* arrays for object i as [offsets[i]:offsets[i+1]]",
+      "object_fused_features9": "float64 (K, 9) - reference fused-crop O9 descriptors (NaN if no fused crop)",
+      "return_world_xyz": "float64 (M, 3) - radar return 3D coordinates in sequence world frame (meters)",
+      "return_t_rel_s": "float64 (M,) - relative return timestamp from sequence start (seconds >= 0)",
+      "return_row_id": "int64 (M,) - unique original radar row index within sequence for new-evidence tracking",
+      "return_pose_id": "int32 (M,) - radar pose index associated with return",
+      "return_observation_count": "int32 (M,) - observation multiplicity count per return",
+      "return_clock_ok": "bool (M,) - True if return timestamp matches trajectory clock within tolerance"
+    }
+  },
+  "sequence_trajectory_npz": {
+    "arrays": {
+      "pose_t_rel_s": "float64 (P,) - relative pose timestamps (seconds >= 0)",
+      "pose_matrices": "float64 (P, 4, 4) - homogeneous world pose transforms M (R=M[:3,:3], t=M[:3,3])",
+      "replay_pose_indices": "int32 (P_replay,) - deduplicated pose indices evaluated in chronological replay"
+    }
+  }
+}

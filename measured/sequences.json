@@ -1,0 +1,413 @@
+{
+  "num_sequences": 14,
+  "total_objects": 456,
+  "total_by_class": {
+    "car": 352,
+    "column": 77,
+    "wall": 27
+  },
+  "first_visit_w3s_supported": {
+    "car": 277,
+    "column": 34,
+    "wall": 22
+  },
+  "all_visits_w3s_supported": {
+    "car": 337,
+    "column": 52,
+    "wall": 25
+  },
+  "sequences": [
+    {
+      "seq_id": "seq_01_single_01",
+      "session": "single_cascade",
+      "annotation_tier": "reviewed_3class",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 79.555,
+      "num_poses": 370,
+      "num_replay_poses": 368,
+      "num_objects": 28,
+      "class_counts": {
+        "car": 15,
+        "column": 8,
+        "wall": 5
+      },
+      "box25_fused_valid_crops": 25,
+      "surface25_fused_valid_crops": 27,
+      "box25_first_visit_supported_w3s": {
+        "car": 15,
+        "column": 2,
+        "wall": 5
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_01_single_01/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_01_single_01/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_01_single_01/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_01_single_01/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_02_single_02",
+      "session": "single_cascade",
+      "annotation_tier": "reviewed_3class",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 185.709,
+      "num_poses": 507,
+      "num_replay_poses": 507,
+      "num_objects": 66,
+      "class_counts": {
+        "car": 35,
+        "column": 26,
+        "wall": 5
+      },
+      "box25_fused_valid_crops": 56,
+      "surface25_fused_valid_crops": 60,
+      "box25_first_visit_supported_w3s": {
+        "car": 26,
+        "column": 6,
+        "wall": 4
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_02_single_02/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_02_single_02/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_02_single_02/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_02_single_02/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_03_single_03",
+      "session": "single_cascade",
+      "annotation_tier": "historical_car_only",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 163.572,
+      "num_poses": 350,
+      "num_replay_poses": 349,
+      "num_objects": 26,
+      "class_counts": {
+        "car": 26,
+        "column": 0,
+        "wall": 0
+      },
+      "box25_fused_valid_crops": 26,
+      "surface25_fused_valid_crops": 25,
+      "box25_first_visit_supported_w3s": {
+        "car": 20,
+        "column": 0,
+        "wall": 0
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_03_single_03/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_03_single_03/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_03_single_03/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_03_single_03/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_04_single_04",
+      "session": "single_cascade",
+      "annotation_tier": "historical_car_only",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 116.736,
+      "num_poses": 395,
+      "num_replay_poses": 394,
+      "num_objects": 20,
+      "class_counts": {
+        "car": 20,
+        "column": 0,
+        "wall": 0
+      },
+      "box25_fused_valid_crops": 20,
+      "surface25_fused_valid_crops": 19,
+      "box25_first_visit_supported_w3s": {
+        "car": 18,
+        "column": 0,
+        "wall": 0
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_04_single_04/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_04_single_04/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_04_single_04/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_04_single_04/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_05_single_05",
+      "session": "single_cascade",
+      "annotation_tier": "historical_car_only",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 210.822,
+      "num_poses": 593,
+      "num_replay_poses": 593,
+      "num_objects": 45,
+      "class_counts": {
+        "car": 45,
+        "column": 0,
+        "wall": 0
+      },
+      "box25_fused_valid_crops": 44,
+      "surface25_fused_valid_crops": 44,
+      "box25_first_visit_supported_w3s": {
+        "car": 42,
+        "column": 0,
+        "wall": 0
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_05_single_05/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_05_single_05/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_05_single_05/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_05_single_05/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_06_single_06",
+      "session": "single_cascade",
+      "annotation_tier": "historical_car_only",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 259.587,
+      "num_poses": 612,
+      "num_replay_poses": 610,
+      "num_objects": 31,
+      "class_counts": {
+        "car": 31,
+        "column": 0,
+        "wall": 0
+      },
+      "box25_fused_valid_crops": 31,
+      "surface25_fused_valid_crops": 31,
+      "box25_first_visit_supported_w3s": {
+        "car": 27,
+        "column": 0,
+        "wall": 0
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_06_single_06/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_06_single_06/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_06_single_06/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_06_single_06/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_07_single_07",
+      "session": "single_cascade",
+      "annotation_tier": "historical_car_only",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 251.029,
+      "num_poses": 691,
+      "num_replay_poses": 691,
+      "num_objects": 30,
+      "class_counts": {
+        "car": 30,
+        "column": 0,
+        "wall": 0
+      },
+      "box25_fused_valid_crops": 29,
+      "surface25_fused_valid_crops": 29,
+      "box25_first_visit_supported_w3s": {
+        "car": 23,
+        "column": 0,
+        "wall": 0
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_07_single_07/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_07_single_07/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_07_single_07/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_07_single_07/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_08_single_08",
+      "session": "single_cascade",
+      "annotation_tier": "historical_car_only",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 175.723,
+      "num_poses": 349,
+      "num_replay_poses": 349,
+      "num_objects": 36,
+      "class_counts": {
+        "car": 36,
+        "column": 0,
+        "wall": 0
+      },
+      "box25_fused_valid_crops": 36,
+      "surface25_fused_valid_crops": 36,
+      "box25_first_visit_supported_w3s": {
+        "car": 29,
+        "column": 0,
+        "wall": 0
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_08_single_08/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_08_single_08/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_08_single_08/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_08_single_08/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_09_single_09",
+      "session": "single_cascade",
+      "annotation_tier": "historical_car_only",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 598.026,
+      "num_poses": 693,
+      "num_replay_poses": 690,
+      "num_objects": 71,
+      "class_counts": {
+        "car": 71,
+        "column": 0,
+        "wall": 0
+      },
+      "box25_fused_valid_crops": 68,
+      "surface25_fused_valid_crops": 65,
+      "box25_first_visit_supported_w3s": {
+        "car": 40,
+        "column": 0,
+        "wall": 0
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_09_single_09/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_09_single_09/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_09_single_09/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_09_single_09/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_10_single_10",
+      "session": "single_cascade",
+      "annotation_tier": "historical_car_only",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 122.374,
+      "num_poses": 349,
+      "num_replay_poses": 349,
+      "num_objects": 15,
+      "class_counts": {
+        "car": 15,
+        "column": 0,
+        "wall": 0
+      },
+      "box25_fused_valid_crops": 14,
+      "surface25_fused_valid_crops": 14,
+      "box25_first_visit_supported_w3s": {
+        "car": 11,
+        "column": 0,
+        "wall": 0
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_10_single_10/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_10_single_10/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_10_single_10/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_10_single_10/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_11_dual_01",
+      "session": "dual_cascade",
+      "annotation_tier": "reviewed_3class",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 463.023,
+      "num_poses": 673,
+      "num_replay_poses": 673,
+      "num_objects": 33,
+      "class_counts": {
+        "car": 11,
+        "column": 17,
+        "wall": 5
+      },
+      "box25_fused_valid_crops": 31,
+      "surface25_fused_valid_crops": 32,
+      "box25_first_visit_supported_w3s": {
+        "car": 10,
+        "column": 10,
+        "wall": 4
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_11_dual_01/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_11_dual_01/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_11_dual_01/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_11_dual_01/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_12_dual_02",
+      "session": "dual_cascade",
+      "annotation_tier": "reviewed_3class",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 326.963,
+      "num_poses": 463,
+      "num_replay_poses": 463,
+      "num_objects": 17,
+      "class_counts": {
+        "car": 6,
+        "column": 8,
+        "wall": 3
+      },
+      "box25_fused_valid_crops": 17,
+      "surface25_fused_valid_crops": 17,
+      "box25_first_visit_supported_w3s": {
+        "car": 6,
+        "column": 4,
+        "wall": 3
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_12_dual_02/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_12_dual_02/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_12_dual_02/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_12_dual_02/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_13_dual_03",
+      "session": "dual_cascade",
+      "annotation_tier": "reviewed_3class",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 116.34,
+      "num_poses": 173,
+      "num_replay_poses": 173,
+      "num_objects": 15,
+      "class_counts": {
+        "car": 5,
+        "column": 9,
+        "wall": 1
+      },
+      "box25_fused_valid_crops": 15,
+      "surface25_fused_valid_crops": 15,
+      "box25_first_visit_supported_w3s": {
+        "car": 5,
+        "column": 7,
+        "wall": 1
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_13_dual_03/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_13_dual_03/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_13_dual_03/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_13_dual_03/trajectory.csv"
+      }
+    },
+    {
+      "seq_id": "seq_14_dual_04",
+      "session": "dual_cascade",
+      "annotation_tier": "reviewed_3class",
+      "radar_sensor": "TI AWR2243-2X-CAS-EVM",
+      "duration_s": 463.533,
+      "num_poses": 649,
+      "num_replay_poses": 649,
+      "num_objects": 23,
+      "class_counts": {
+        "car": 6,
+        "column": 9,
+        "wall": 8
+      },
+      "box25_fused_valid_crops": 21,
+      "surface25_fused_valid_crops": 23,
+      "box25_first_visit_supported_w3s": {
+        "car": 5,
+        "column": 5,
+        "wall": 5
+      },
+      "files": {
+        "crops_box25": "measured/sequences/seq_14_dual_04/crops_box25.npz",
+        "crops_surface25": "measured/sequences/seq_14_dual_04/crops_surface25.npz",
+        "trajectory_npz": "measured/sequences/seq_14_dual_04/trajectory.npz",
+        "trajectory_csv": "measured/sequences/seq_14_dual_04/trajectory.csv"
+      }
+    }
+  ]
+}
